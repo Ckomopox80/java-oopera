@@ -1,3 +1,5 @@
+// Проект «Опера» — Яндекс Практикум, модуль 5 ООП
+// GitHub: https://github.com/Ckomopox80/java-oopera
 import java.util.ArrayList;
 
 public class Theatre {
